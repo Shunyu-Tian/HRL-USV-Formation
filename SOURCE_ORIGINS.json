@@ -1,0 +1,526 @@
+{
+  "scope": "40D navigation / 45D formation only; no checkpoints, samples, results or logs",
+  "files": [
+    {
+      "source": "formation_project\\formation\\__init__.py",
+      "destination": "formation/__init__.py"
+    },
+    {
+      "source": "formation_project\\formation\\configuration.py",
+      "destination": "formation/configuration.py"
+    },
+    {
+      "source": "formation_project\\formation\\environment.py",
+      "destination": "formation/environment.py"
+    },
+    {
+      "source": "formation_project\\formation\\identity.py",
+      "destination": "formation/identity.py"
+    },
+    {
+      "source": "formation_project\\formation\\leader_apf.py",
+      "destination": "formation/leader_apf.py"
+    },
+    {
+      "source": "formation_project\\formation\\observations.py",
+      "destination": "formation/observations.py"
+    },
+    {
+      "source": "formation_project\\formation\\rewards.py",
+      "destination": "formation/rewards.py"
+    },
+    {
+      "source": "formation_project\\formation\\safe_waypoints.py",
+      "destination": "formation/safe_waypoints.py"
+    },
+    {
+      "source": "formation_project\\formation\\td3.py",
+      "destination": "formation/td3.py"
+    },
+    {
+      "source": "formation_project\\formation\\topology.py",
+      "destination": "formation/topology.py"
+    },
+    {
+      "source": "formation_project\\formation\\training.py",
+      "destination": "formation/training.py"
+    },
+    {
+      "source": "formation_project\\formation\\waypoints.py",
+      "destination": "formation/waypoints.py"
+    },
+    {
+      "source": "formation_project\\formation\\backends\\__init__.py",
+      "destination": "formation/backends/__init__.py"
+    },
+    {
+      "source": "formation_project\\formation\\backends\\compact_lake.py",
+      "destination": "formation/backends/compact_lake.py"
+    },
+    {
+      "source": "formation_project\\formation\\backends\\compact_geometry.py",
+      "destination": "formation/backends/compact_geometry.py"
+    },
+    {
+      "source": "src\\lake\\config.py",
+      "destination": "src\\lake\\config.py"
+    },
+    {
+      "source": "src\\lake\\pid.py",
+      "destination": "src\\lake\\pid.py"
+    },
+    {
+      "source": "src\\lake\\scenario.py",
+      "destination": "src\\lake\\scenario.py"
+    },
+    {
+      "source": "src\\lake\\__init__.py",
+      "destination": "src\\lake\\__init__.py"
+    },
+    {
+      "source": "src\\traffic\\__init__.py",
+      "destination": "src/traffic/__init__.py"
+    },
+    {
+      "source": "src\\traffic\\fast_session.py",
+      "destination": "src/traffic/fast_session.py"
+    },
+    {
+      "source": "src\\simulation.py",
+      "destination": "src/simulation.py"
+    },
+    {
+      "source": "src\\data\\map_geometry.json",
+      "destination": "src/data/map_geometry.json"
+    },
+    {
+      "source": "client\\src\\holoocean\\agents.py",
+      "destination": "client\\src\\holoocean\\agents.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\bst_graph.py",
+      "destination": "client\\src\\holoocean\\bst_graph.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\command.py",
+      "destination": "client\\src\\holoocean\\command.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\environments.py",
+      "destination": "client\\src\\holoocean\\environments.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\exceptions.py",
+      "destination": "client\\src\\holoocean\\exceptions.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fftwaves.py",
+      "destination": "client\\src\\holoocean\\fftwaves.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\flashlight.py",
+      "destination": "client\\src\\holoocean\\flashlight.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\holoocean.py",
+      "destination": "client\\src\\holoocean\\holoocean.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\holooceanclient.py",
+      "destination": "client\\src\\holoocean\\holooceanclient.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\joint_constraints.py",
+      "destination": "client\\src\\holoocean\\joint_constraints.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\packagemanager.py",
+      "destination": "client\\src\\holoocean\\packagemanager.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\sensors.py",
+      "destination": "client\\src\\holoocean\\sensors.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\shmem.py",
+      "destination": "client\\src\\holoocean\\shmem.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\spaces.py",
+      "destination": "client\\src\\holoocean\\spaces.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\tide_cycle.py",
+      "destination": "client\\src\\holoocean\\tide_cycle.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\time_cycle.py",
+      "destination": "client\\src\\holoocean\\time_cycle.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\util.py",
+      "destination": "client\\src\\holoocean\\util.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\weather.py",
+      "destination": "client\\src\\holoocean\\weather.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\__init__.py",
+      "destination": "client\\src\\holoocean\\__init__.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\actuator.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\actuator.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\control.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\control.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\fossen_interface.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\fossen_interface.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\helper_functions.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\helper_functions.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\otter.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\otter.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\torpedo.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\torpedo.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\fossen_dynamics\\__init__.py",
+      "destination": "client\\src\\holoocean\\fossen_dynamics\\__init__.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\AcousticBeaconSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\AcousticBeaconSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\DepthSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\DepthSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\DVLSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\DVLSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\GPSSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\GPSSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\ImagingSonar.py",
+      "destination": "client\\src\\holoocean\\lcm\\ImagingSonar.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\IMUSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\IMUSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\LocationSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\LocationSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\main.py",
+      "destination": "client\\src\\holoocean\\lcm\\main.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\OrientationSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\OrientationSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\PoseSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\PoseSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\RangeFinderSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\RangeFinderSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\RGBCamera.py",
+      "destination": "client\\src\\holoocean\\lcm\\RGBCamera.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\RotationSensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\RotationSensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\VelocitySensor.py",
+      "destination": "client\\src\\holoocean\\lcm\\VelocitySensor.py"
+    },
+    {
+      "source": "client\\src\\holoocean\\lcm\\__init__.py",
+      "destination": "client\\src\\holoocean\\lcm\\__init__.py"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "THIRD_PARTY_LICENSES/HoloOcean-LICENSE.txt"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\action_constraints.py",
+      "destination": "navigation\\action_constraints.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\agent.py",
+      "destination": "navigation\\agent.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\checkpoint_io.py",
+      "destination": "navigation\\checkpoint_io.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\completion.py",
+      "destination": "navigation\\completion.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\contract.py",
+      "destination": "navigation\\contract.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\curriculum.py",
+      "destination": "navigation\\curriculum.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\diagnostics.py",
+      "destination": "navigation\\diagnostics.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\environment.py",
+      "destination": "navigation\\environment.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\exploration.py",
+      "destination": "navigation\\exploration.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\geodesic.py",
+      "destination": "navigation\\geodesic.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\hindsight.py",
+      "destination": "navigation\\hindsight.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\native_runtime.py",
+      "destination": "navigation\\native_runtime.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\observation.py",
+      "destination": "navigation\\observation.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\paths.py",
+      "destination": "navigation\\paths.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\replay.py",
+      "destination": "navigation\\replay.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\replay_success.py",
+      "destination": "navigation\\replay_success.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\replay_uniform.py",
+      "destination": "navigation\\replay_uniform.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\reward.py",
+      "destination": "navigation\\reward.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\route_sampling.py",
+      "destination": "navigation\\route_sampling.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\run.py",
+      "destination": "navigation\\run.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\spatial_tasks.py",
+      "destination": "navigation\\spatial_tasks.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\lake\\hull.py",
+      "destination": "navigation\\lake\\hull.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\lake\\pd.py",
+      "destination": "navigation\\lake\\pd.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\lake\\scenario.py",
+      "destination": "navigation\\lake\\scenario.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\lake\\__init__.py",
+      "destination": "navigation\\lake\\__init__.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\sensors\\lidar.py",
+      "destination": "navigation\\sensors\\lidar.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\sensors\\__init__.py",
+      "destination": "navigation\\sensors\\__init__.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tests\\test_completion.py",
+      "destination": "navigation\\tests\\test_completion.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tests\\test_critic_routes.py",
+      "destination": "navigation\\tests\\test_critic_routes.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tests\\test_curriculum40.py",
+      "destination": "navigation\\tests\\test_curriculum40.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tests\\test_ep300_restore.py",
+      "destination": "navigation\\tests\\test_ep300_restore.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tests\\test_gate01_focus.py",
+      "destination": "navigation\\tests\\test_gate01_focus.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tests\\test_spatial_tasks.py",
+      "destination": "navigation\\tests\\test_spatial_tasks.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\audit_channel.py",
+      "destination": "navigation\\tools\\audit_channel.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\authorize_start.py",
+      "destination": "navigation\\tools\\authorize_start.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\build_maps_ue.py",
+      "destination": "navigation\\tools\\build_maps_ue.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\geometry.py",
+      "destination": "navigation\\tools\\geometry.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\inspect_geometry_ue.py",
+      "destination": "navigation\\tools\\inspect_geometry_ue.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\observe_static_runtime.py",
+      "destination": "navigation\\tools\\observe_static_runtime.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\plan_gate.py",
+      "destination": "navigation\\tools\\plan_gate.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\prepare.py",
+      "destination": "navigation\\tools\\prepare.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\verify.py",
+      "destination": "navigation\\tools\\verify.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\verify_continuation.py",
+      "destination": "navigation\\tools\\verify_continuation.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\verify_fixed_obstacles.py",
+      "destination": "navigation\\tools\\verify_fixed_obstacles.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\tools\\verify_native_pipeline.py",
+      "destination": "navigation\\tools\\verify_native_pipeline.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\configs\\benchmark_scenes_reference.json",
+      "destination": "navigation\\configs\\benchmark_scenes_reference.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\configs\\maps.json",
+      "destination": "navigation\\configs\\maps.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\navigation_runtime\\static_source\\configs\\training.json",
+      "destination": "navigation\\configs\\training.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\models\\ep2800\\implementation\\numeric_td3.py",
+      "destination": "paper_runtime/numeric_td3.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\models\\ep2800\\implementation\\sector_runtime.py",
+      "destination": "paper_runtime/sector_runtime.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\models\\ep2800\\implementation\\interventions.py",
+      "destination": "paper_runtime/interventions.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\models\\ep2800\\implementation\\numeric_runtime.py",
+      "destination": "paper_runtime/numeric_runtime.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\models\\ep2800\\implementation\\guarded_apf.py",
+      "destination": "paper_runtime/guarded_apf.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\models\\ep2800\\inference_contract.json",
+      "destination": "configs/inference_contract.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\training_remote\\historical_source\\models\\navigation_identity.json",
+      "destination": "configs/navigation_identity.json"
+    },
+    {
+      "source": "comparison_methods\\pretest\\metrics.py",
+      "destination": "evaluation/metrics.py"
+    },
+    {
+      "source": "comparison_methods\\pretest\\native_contact_contract.py",
+      "destination": "evaluation/native_contact.py"
+    },
+    {
+      "source": "comparison_methods\\benchmark_four_scenes\\adapter.py",
+      "destination": "paper_runtime/scenes.py"
+    },
+    {
+      "source": "integrations\\four_scene_runtime_20261201\\installed\\configs\\fleet_maps.json",
+      "destination": "scenes/fleet_maps.json"
+    },
+    {
+      "source": "integrations\\four_scene_runtime_20261201\\installed\\scripts\\fleet_traffic.py",
+      "destination": "scenes/fleet_traffic.py"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\evaluation\\map_bundle\\00_main_training_geometry.json",
+      "destination": "scenes/00_main_training_geometry.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\evaluation\\map_bundle\\01_open_single_geometry.json",
+      "destination": "scenes/01_open_single_geometry.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\evaluation\\map_bundle\\02_wide_narrow_channel_geometry.json",
+      "destination": "scenes/02_wide_narrow_channel_geometry.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\evaluation\\map_bundle\\03_static_islands_geometry.json",
+      "destination": "scenes/03_static_islands_geometry.json"
+    },
+    {
+      "source": "integrations\\holoocean_20261110\\_work\\sources\\USV-Formation-Static-EP700-EP2800\\evaluation\\map_bundle\\04_dynamic_islands_geometry.json",
+      "destination": "scenes/04_dynamic_islands_geometry.json"
+    }
+  ],
+  "organization_notes": "Only 40D navigation and 45D upper formation; sensor and path adapters relocated. No pretrained weight or run output is distributed."
+}

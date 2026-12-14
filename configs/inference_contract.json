@@ -1,0 +1,17 @@
+{
+  "upper_observation_size": 45,
+  "upper_implementation": "numeric_td3.py with fixed input_scale",
+  "role_conditioned": true,
+  "sector_extra_each_side_deg": 30.0,
+  "apf": {
+    "range_m": 2.4,
+    "gain": 1.0,
+    "yaw_delta_max": 0.12,
+    "vehicle_ids": [
+      2,
+      3,
+      4
+    ]
+  },
+  "leader_speed_cap_mps": 0.5
+}

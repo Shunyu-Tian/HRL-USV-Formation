@@ -1,0 +1,111 @@
+{
+  "schema": "formation_framework_v7",
+  "team_size": 4,
+  "leader_id": 1,
+  "vehicle_ids": [
+    "USV_01",
+    "USV_02",
+    "USV_03",
+    "USV_04"
+  ],
+  "lidar_sectors": 30,
+  "navigation_observation_size": 40,
+  "navigation_period_s": 0.1,
+  "physics_dt_s": 0.016666666666666666,
+  "communication": "synchronous_full_position_broadcast",
+  "action_representation": "relative_inertial_parent_sector_annulus_xy_m",
+  "reward_scale": 1.0,
+  "mission": {
+    "goal_xy": [
+      25,
+      -27
+    ],
+    "goal_radius_m": 8,
+    "nominal_spacing_m": 5,
+    "hull_radius_m": 0.8,
+    "clearance_m": 1,
+    "initial_poses": [
+      [
+        -22,
+        24,
+        -0.7853981633974483
+      ],
+      [
+        -22,
+        29,
+        -0.7853981633974483
+      ],
+      [
+        -27,
+        24,
+        -0.7853981633974483
+      ],
+      [
+        -27,
+        29,
+        -0.7853981633974483
+      ]
+    ],
+    "waves": 0.2
+  },
+  "control": {
+    "upper_period_s": 0.5,
+    "max_upper_steps": 1000,
+    "leader_speed_cap_mps": 0.5
+  },
+  "waypoint": {
+    "low_xy": [
+      -5.0,
+      -5.0
+    ],
+    "high_xy": [
+      5.0,
+      5.0
+    ],
+    "radius_min_m": 3.0,
+    "radius_max_m": 5.0,
+    "max_noise_fraction": 0.2,
+    "static_clearance_m": 1.0,
+    "safety_mode": "lidar_5m",
+    "lidar_block_range_m": 5.0,
+    "max_turn_deg": 30.0,
+    "turn_fallback": "minimum_safe_parent_turn",
+    "infeasible_penalty": 200
+  },
+  "reward": {
+    "progress_weight": 0,
+    "formation_weight": 30,
+    "formation_hold_bonus_weight": 45,
+    "safety_weight": 20.0,
+    "collision_weight": 200,
+    "step_weight": 0.1,
+    "success_weight": 200.0,
+    "formation_tolerance_m": 0.5
+  },
+  "nonleader": {
+    "td3": {
+      "gamma": 0.9974905699336811,
+      "tau": 0.0012523506095245551,
+      "actor_lr": 3e-06,
+      "critic_lr": 0.0001,
+      "policy_delay": 2,
+      "target_noise_m": 0.2,
+      "noise_clip_m": 0.6,
+      "hidden_width": 256
+    },
+    "training": {
+      "episodes": 3000,
+      "batch_size": 256,
+      "replay_capacity": 300000,
+      "learning_starts": 512,
+      "warmup_steps": 0,
+      "updates_per_step": 1,
+      "exploration_std_m": 0.3,
+      "seed": 20261104,
+      "checkpoint_every": 25
+    }
+  },
+  "leader_control": "frozen_navigation_to_mission_goal",
+  "waypoint_sector_rule": "deputy_leader_semicircle_followers_parent_intersection",
+  "collision_mode": "native_contact"
+}

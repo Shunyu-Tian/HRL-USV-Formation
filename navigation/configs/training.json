@@ -1,0 +1,297 @@
+{
+  "task": "static_v24_gate01_pd40",
+  "seed": 23,
+  "waves": 1.0,
+  "observation_size": 40,
+  "action_low": [
+    0.0,
+    -0.45
+  ],
+  "action_high": [
+    0.6,
+    0.45
+  ],
+  "pd_maximum_reference_mps": 0.6,
+  "measured_speed_acceptance_ceiling_mps": 0.6,
+  "decision_hz": 10,
+  "physics_hz": 60,
+  "goal_radius_m": 0.5,
+  "deadline_seconds": 300,
+  "gamma": 0.999,
+  "timeout_mode": "finite_horizon_terminal_no_bootstrap",
+  "reward": {
+    "goal_progress_weight": 10.0,
+    "clearance_potential_weight": 0.5,
+    "time_cost_per_second": 0.5,
+    "success": 300.0,
+    "collision": -300.0,
+    "route_violation": -300.0,
+    "yaw_cost_per_second": 0.1,
+    "action_change_weight": 0.05,
+    "action_change_scale": [
+      0.6,
+      0.45
+    ],
+    "action_change_source": "pd_applied_reference",
+    "safe_distance_m": 1.5,
+    "potential_steepness": 10.0,
+    "timeout": -30.0,
+    "progress_distance": "euclidean",
+    "potential_mode": "legacy_undiscounted_difference"
+  },
+  "scene_labels": {
+    "main": 0,
+    "single": 1,
+    "channel": 2,
+    "static": 3,
+    "dynamic": 4
+  },
+  "training_maps": [
+    "main"
+  ],
+  "validation_only_maps": [
+    "single",
+    "channel",
+    "static",
+    "dynamic"
+  ],
+  "maximum_episodes": 2184,
+  "checkpoint_every_episodes": 20,
+  "main_development_probe_after_final_stage": true,
+  "main_probe_every_episodes": 100,
+  "reward_scale": 0.1,
+  "dynamic_reward_enabled": false,
+  "artificial_obstacle_speed_cap": false,
+  "import_legacy_weights": false,
+  "import_legacy_replay": false,
+  "warmup_steps": 2000,
+  "batch_size": 512,
+  "replay_capacity": 1200000,
+  "cpu_threads": 2,
+  "output_root": "runs/navigation",
+  "archive_root": "F:\\HoloOcean_Training_Archive\\20261021_before_gate01_focus",
+  "map_approval_required": true,
+  "curriculum": {
+    "geodesic_bins_m": [
+      [
+        2.5,
+        4
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        12,
+        20
+      ],
+      [
+        20,
+        32
+      ],
+      [
+        32,
+        48
+      ],
+      [
+        48,
+        66
+      ],
+      [
+        66,
+        100
+      ]
+    ],
+    "recent_window": 40,
+    "window_change_from_stage": 0,
+    "previous_recent_window": 20,
+    "promote_success": 0.9,
+    "promote_max_collisions": 2,
+    "current_fraction": 0.65,
+    "peek_fraction": 0.1,
+    "review_fraction": 0.25,
+    "heading_jitter_deg": 90,
+    "forced_promotion": false,
+    "relaxed_after_current_cases": 120,
+    "relaxed_promote_success": 0.9,
+    "starts_per_distance_bin": 60,
+    "final_official_fraction": 0.6,
+    "final_recent_fraction": 0.25,
+    "final_review_fraction": 0.15,
+    "official_jitter_fraction": 0.3,
+    "official_jitter_m": 1.0,
+    "official_jitter_deg": 20.0,
+    "scene_sequence": [
+      "main"
+    ],
+    "evaluation_scene_sequence": [
+      "main",
+      "single",
+      "channel",
+      "static",
+      "dynamic"
+    ],
+    "all_scenes_static": true,
+    "route_sampling": {
+      "enabled": true,
+      "detour_fraction": 0.8,
+      "recent_review_fraction": 0.8,
+      "family_selection": "half_uniform_half_bounded_recent_failure",
+      "history_per_level_family": 30
+    },
+    "spatial_tasks": {
+      "enabled": true,
+      "cell_m": 4.0,
+      "official_rehearsal_fraction": 0.2,
+      "detour_fraction": 0.6,
+      "start_level": 2,
+      "task": "random_start_and_goal_in_main_only",
+      "full_heading_fraction": 0.3,
+      "jitter_m": 0.24,
+      "completion_requires_spatial_probe": true,
+      "connected_safe_points": 17574,
+      "spatial_cells": 356
+    },
+    "route_focus": {
+      "enabled": true,
+      "fraction": 0.35,
+      "family": "Gate01_West",
+      "distance_level": 4,
+      "heading_jitter_deg": 90,
+      "full_heading_fraction": 0.3,
+      "probe_every_episodes": 20,
+      "required_probe_cases": 21,
+      "required_probe_successes": 21,
+      "maximum_probe_collisions": 0,
+      "maximum_probe_timeouts": 0,
+      "role": "main-map targeted regression; not external heldout",
+      "keep_general_sampling": true
+    }
+  },
+  "acceptance": {
+    "development_cases_per_map": 100,
+    "confirmation_cases_per_map": 100,
+    "success_required_per_100": 100,
+    "maximum_collisions": 0,
+    "maximum_timeouts": 0,
+    "same_frozen_weights_across_all_five_maps": true,
+    "heldout_cases_per_map": 100,
+    "heldout_used_for_training_or_model_selection": false,
+    "channel_requires_nine_ordered_gates": true,
+    "finite_suite_success_is_not_universal_guarantee": true
+  },
+  "her": {
+    "enabled": true,
+    "goals_per_episode": 2,
+    "distance": "euclidean",
+    "native_substep_termination": true,
+    "skip_initially_achieved": true,
+    "goal_selection": "uniform_achieved",
+    "maximum_pool_fraction": 0.25
+  },
+  "successful_replay": {
+    "batch_fraction": 0.2,
+    "capacity": 60000,
+    "episodes_per_static_stage": 12,
+    "original_goal_success_only": true,
+    "sampling": "uniform_with_success_topup_and_unique_transition_ids"
+  },
+  "exploration": {
+    "enabled": true,
+    "kind": "ar1_zero_start",
+    "rho": 0.95,
+    "initial_std": [
+      0.25,
+      0.25
+    ],
+    "final_std": [
+      0.06,
+      0.05
+    ],
+    "units": "physical_mps_rad_s",
+    "near_goal_radius_m": 3.0,
+    "near_goal_multiplier": 0.25,
+    "far_goal_radius_m": 8.0,
+    "far_goal_multiplier": 0.5,
+    "schedule": "linear_by_curriculum_stage"
+  },
+  "fresh_training": false,
+  "lineage": {
+    "source_weights_imported": true,
+    "optimizer_imported": true,
+    "replay_imported": true,
+    "curriculum_restarted_at": null,
+    "design_reference": "stage1-ep300-before-dynamic-risk-v15",
+    "preserved_run": "F:/HoloOcean_Runs/static_v20_route_recovery_20261020",
+    "parent_run": "F:\\HoloOcean_Runs\\static_v23_fullmap_pd40_20261021",
+    "parent_episode": 1784,
+    "current_actor_preserved": true,
+    "current_optimizers_preserved": true,
+    "current_replay_preserved": true,
+    "critic_calibration_before_actor_updates": false,
+    "original_run_started_without_legacy_weights": true,
+    "source": "Gate01_targeted_main_continuation"
+  },
+  "control": {
+    "kind": "pd_direct_setpoint_v1",
+    "integral": false,
+    "reference_slew": false,
+    "derivative_filter_tau_s": 0.16,
+    "maximum_speed_reference_mps": 0.6,
+    "yaw_reference_limit_rad_s": 0.45,
+    "control_hz": 60,
+    "observation_states_added": 0
+  },
+  "learning_starts": 1024,
+  "actor_starts": 2000,
+  "training_enabled": true,
+  "td3": {
+    "actor_learning_rate": 0.0001,
+    "critic_learning_rate": 0.0001,
+    "policy_noise": [
+      0.1,
+      0.05
+    ],
+    "noise_clip": [
+      0.2,
+      0.1
+    ],
+    "policy_delay": 2,
+    "tau": 0.005,
+    "actor_logit_penalty": 0.003,
+    "n_step_loss_weight": 0.5,
+    "actor_terminal_mae_limit": 8.0,
+    "terminal_anchor_weight": 0.05
+  },
+  "action_constraints": {
+    "actor_slew": [
+      0.14,
+      0.09
+    ],
+    "environment_slew": [
+      0.2,
+      0.14
+    ],
+    "obstacle_dependent_speed_cap": false,
+    "critic_action": "executed_projection"
+  },
+  "replay_learning": {
+    "enabled": true,
+    "n_step": 10,
+    "terminal_fraction": 0.125,
+    "successful_detour_fraction": 0.25,
+    "detour_fraction": 0.25,
+    "uniform_remainder": 0.125,
+    "strategy": "route_terminal_unique_mixture_v1",
+    "importance_correction": false,
+    "objective": "explicit route/terminal mixture; 50% one-step + 50% behaviour 10-step TD",
+    "recent_real_fraction": 0.25,
+    "recent_after_episode": 1200,
+    "recent_episode_window": 120
+  },
+  "route_diagnostic_every_episodes": 40
+}

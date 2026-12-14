@@ -1,0 +1,8 @@
+numpy
+scipy
+torch
+matplotlib
+psutil
+shapely
+orjson
+pywin32; sys_platform == 'win32'
