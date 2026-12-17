@@ -1,4 +1,4 @@
-# Hierarchical Reinforcement Learning for Scalable and Geometrically Adaptive Formation Control of Underactuated Surface Vehicles
+# Topology-Reconfigurable and Role-Adaptive Formation Control: Team-Size-Generalizable Reinforcement Learning for Multi-USV Systems
 
 Source code for the paper's **40-dimensional navigation / 45-dimensional upper formation** implementation. The reference native integration controls four underactuated USVs. This repository contains source and configuration only: pretrained weights, replay buffers, training/test measurements, logs, videos, result tables, Unreal assets and packaged simulators are not distributed here.
 
